@@ -1,0 +1,34 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "First Blog Post",
+      "body": "This is the first blog post's content. It's all about testing our JSON database.",
+      "author": "roti"
+    },
+    {
+      "id": "2",
+      "title": "Second Blog Post",
+      "body": "Some random deep thoughts and an experimental write-up.",
+      "author": "okarun"
+    },
+    {
+      "id": "3",
+      "title": "React Tips and Tricks",
+      "body": "Learn how to delete blogs, pass props, and avoid common pitfalls in React.",
+      "author": "takopi"
+    },
+    {
+      "id": "4",
+      "title": "Cooking with Roti",
+      "body": "Sharing some roti recipes and cooking tips.",
+      "author": "roti"
+    },
+    {
+      "id": "3410",
+      "title": "Kushagra Krishn",
+      "body": "Wake 6:30 am\nscholl 7:00am\naagaye 2:00pm\nphone chalaya&kahan kaya\n1hr rest\nacting prep\nshaam ko ghumi\n8-10pm:pahai\n11pm sou gaya",
+      "author": "Mummy "
+    }
+  ]
+}
